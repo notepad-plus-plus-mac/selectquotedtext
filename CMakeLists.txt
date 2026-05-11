@@ -33,5 +33,5 @@ set_target_properties(selectquotedtext PROPERTIES
     OUTPUT_NAME "selectquotedtext"
 )
 
-set(PLUGIN_INSTALL_DIR "$ENV{HOME}/.notepad++/plugins/selectquotedtext")
+set(PLUGIN_INSTALL_DIR "$ENV{HOME}/.nextpad++/plugins/selectquotedtext")
 install(TARGETS selectquotedtext DESTINATION "${PLUGIN_INSTALL_DIR}")
